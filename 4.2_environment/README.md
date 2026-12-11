@@ -13,6 +13,7 @@ b)  Digital platforms consume significant energy through data centers and device
 ---
 
 ## 2) Case A — Data‑centre operator: <Azure/Microsoft>
+![Project Screenshot](https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/243575921/original/96d7a9deb81db8ff46c1ff39b4fb60b073b3ebf3/support-microsoft-azure-cloud.jpg)
 
 ### 2.1 What they report (energy, carbon by scope, water)
 Scope 1, 2, and 3 Emissions: Microsoft has committed to disclosing its greenhouse gas emissions in accordance with the GHG Protocol, including direct (Scope 1), indirect (Scope 2), and value chain emissions (Scope 3).
