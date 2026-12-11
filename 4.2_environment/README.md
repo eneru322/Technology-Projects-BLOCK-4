@@ -27,7 +27,7 @@ https://www.microsoft.com/en-us/corporate-responsibility/topics/sustainability/r
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
 
-<img src="https://emissionsintelligence.com/wp-content/uploads/2024/12/location-based-vs-market-based-emissions-image.png" alt="Project Screenshot" width="800">
+![Project Screenshot](https://images.weserv.nl/?url=emissionsintelligence.com/wp-content/uploads/2024/12/location-based-vs-market-based-emissions-image.png)
 
 Location-based (LB) vs Market-based (MB) electricity emissions
 The key difference is what the emissions calculation represents:
