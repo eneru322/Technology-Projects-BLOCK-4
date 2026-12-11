@@ -45,7 +45,7 @@ Workload flexibility: Training, batch processing and other non-time-critical wor
 
 https://committees.parliament.uk/writtenevidence/164856/html/
 https://datacenters.microsoft.com/sustainability/efficiency/
-[Project Screenshot](https://tse3.mm.bing.net/th/id/OIP.Kkl0ESE8Exc1L2zYLhd6swHaGQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
+![Project Screenshot](https://tse3.mm.bing.net/th/id/OIP.Kkl0ESE8Exc1L2zYLhd6swHaGQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)
 ---
 
 ## 3) Case B — Digital platform: <Platform name>
